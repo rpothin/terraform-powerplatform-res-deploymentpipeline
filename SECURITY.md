@@ -14,12 +14,15 @@ If you discover a security vulnerability in this module, please report it respon
 ### How to Report
 
 1. **Do NOT open a public issue** for security vulnerabilities.
-2. Email the maintainer directly at the address listed in [MAINTAINERS.md](MAINTAINERS.md), or use [GitHub's private vulnerability reporting](../../security/advisories/new).
+2. Use [GitHub's private vulnerability reporting](../../security/advisories/new) for a confidential report.
+3. If private reporting is unavailable, contact the maintainer directly at the address listed in [MAINTAINERS.md](MAINTAINERS.md).
 3. Include:
    - Description of the vulnerability
    - Steps to reproduce
    - Potential impact
    - Suggested fix (if any)
+
+For conduct concerns, follow the reporting process in [Code of Conduct](CODE_OF_CONDUCT.md) and do not post sensitive details publicly. For public GitHub content unrelated to a vulnerability, use [GitHub's content reporting process](https://github.com/contact/report-abuse).
 
 ### What to Expect
 
